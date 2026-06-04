@@ -1,0 +1,24 @@
+# Binary
+auditor
+auditor.exe
+
+# Certs (generated locally)
+certs/*.crt
+certs/*.key
+certs/*.pem
+certs/*.p12
+certs/*.srl
+
+# Reports
+*.json
+audit-report.json
+
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
